@@ -205,3 +205,39 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Python version manager
+.python-version
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# DBT build artifacts
+cin_mnh_dbt/target/
+cin_mnh_dbt/logs/
+
+# Local databases
+*.duckdb
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
